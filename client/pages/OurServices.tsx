@@ -54,34 +54,63 @@ type SplitPriceService = {
 };
 
 const pedicurePackages: PackageItem[] = [
+
   {
-    name: "Cozy Harvest Pedicure",
-    description: "A cozy seasonal ritual featuring pumpkin spice soak and milk & honey care — pure comfort in every step.",
-    image: "/imgs/tropical.png",
-    imageAlt: "Seasonal spotlight preview",
+    name: "Mistletoes Pedicure",
+    description: "Relax, Refresh, Renew — a festive seasonal pedicure with peppermint-infused treatments and holiday warmth.",
+    image: "/imgs/Mistletoes_horizontal.png",
+    imageAlt: "Mistletoes Pedicure seasonal spotlight",
     includes: [
       "Warm Neck Wrap",
-      "Pumpkin Spice Soak",
-      "Milk & Honey Sugar Scrub",
+      "Fresh Milk & Peppermint Sea Salt Soak",
+      "Peppermint Sugar Scrub",
       "Cuticle Treatment & Nail Trim",
-      "Milk & Honey Cream Mask",
-      "Slaye Nourishing Serum",
-      "Wooden Pressure-Point Massage",
-      "Pumpkin Spice Lotion",
+      "Peppermint Mud Mask",
+      "Paraffin Wax",
+      "Pressure-Point Roller Massage",
+      "Peppermint Massage Lotion",
       "10-Minute Massage",
-      "Oil Candle Massage",
-      "Hot Stone Therapy",
+      "Warm Candle Oil Massage",
       "Warm Towel Wrap",
-      "Complimentary Seasonal Beverage",
+      "Complimentary Holiday Beverage",
     ],
     massage: "10 min massage",
     seasonal: true,
     promoPrice: "$63",
     originalPrice: "$75",
-    promoNote: "Add on gel polish $20",
+    promoNote: "Add-ons Gel polish $20",
     gel: "$20",
     gelLabel: "Gel +$20",
   },
+
+  // {
+  //   name: "Cozy Harvest Pedicure",
+  //   description: "A cozy seasonal ritual featuring pumpkin spice soak and milk & honey care — pure comfort in every step.",
+  //   image: "/imgs/tropical.png",
+  //   imageAlt: "Seasonal spotlight preview",
+  //   includes: [
+  //     "Warm Neck Wrap",
+  //     "Pumpkin Spice Soak",
+  //     "Milk & Honey Sugar Scrub",
+  //     "Cuticle Treatment & Nail Trim",
+  //     "Milk & Honey Cream Mask",
+  //     "Slaye Nourishing Serum",
+  //     "Wooden Pressure-Point Massage",
+  //     "Pumpkin Spice Lotion",
+  //     "10-Minute Massage",
+  //     "Oil Candle Massage",
+  //     "Hot Stone Therapy",
+  //     "Warm Towel Wrap",
+  //     "Complimentary Seasonal Beverage",
+  //   ],
+  //   massage: "10 min massage",
+  //   seasonal: true,
+  //   promoPrice: "$63",
+  //   originalPrice: "$75",
+  //   promoNote: "Add on gel polish $20",
+  //   gel: "$20",
+  //   gelLabel: "Gel +$20",
+  // },
   {
     name: "Luxury Slaye",
     regular: "$90",
@@ -481,7 +510,7 @@ function PackageCard({
                   Enlarged preview image for {item.name}.
                 </DialogDescription>
                 <div className="flex items-center justify-center bg-black p-3 sm:p-4">
-                  <div className="aspect-square w-full max-w-[min(80vw,32rem)] overflow-hidden rounded-full border border-white/10">
+                  <div className="aspect-square w-full max-w-[min(80vw,32rem)] overflow-hidden rounded-xl border border-white/10">
                     <img
                       src={item.image}
                       alt={item.imageAlt ?? item.name}
@@ -662,6 +691,7 @@ export default function OurServices() {
     // Initialize Plyr once
     if (!plyrInstanceRef.current) {
       try {
+        (el as HTMLVideoElement).playsInline = true;
         plyrInstanceRef.current = new Plyr(el, {
           controls: ['play', 'progress', 'mute', 'fullscreen'],
           autoplay: true,
@@ -669,7 +699,6 @@ export default function OurServices() {
           loop: { active: true },
           ratio: '16:9',
           fullscreen: { enabled: true, fallback: true, iosNative: false },
-          playsinline: true,
         });
       } catch (e) {
         // ignore init errors
@@ -868,7 +897,7 @@ export default function OurServices() {
                 autoPlay
                 className="w-full h-full object-cover"
               >
-                <source src="/vids/tropical.mp4" type="video/mp4" />
+                <source src="/imgs/Mistletoes_Loop_vid.mp4" type="video/mp4" />
                 Your browser does not support the video tag.
               </video>
             </div>
