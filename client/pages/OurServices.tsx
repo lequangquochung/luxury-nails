@@ -57,7 +57,7 @@ const pedicurePackages: PackageItem[] = [
 
   {
     name: "Mistletoes Pedicure",
-    description: "Relax, Refresh, Renew — a festive seasonal pedicure with peppermint-infused treatments and holiday warmth.",
+    description: "Relax, Refresh, Renew — a festive seasonal pedicure with holiday warmth.",
     image: "/imgs/Mistletoes_horizontal.png",
     imageAlt: "Mistletoes Pedicure seasonal spotlight",
     includes: [
